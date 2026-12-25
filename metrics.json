@@ -1,0 +1,281 @@
+{
+ "schema_version": "1.0",
+ "article": {
+  "title": "AutoQuantumDynamics: a verification-first platform from ab initio potential energy surfaces to quantum scattering observables",
+  "journal": "AIResearch",
+  "paper_license": "CC-BY-NC-4.0"
+ },
+ "software_validation": {
+  "main_regression": {
+   "tests_total": 184,
+   "elapsed_s": 73.324,
+   "status": "OK",
+   "tests_skipped": 4,
+   "job_id": "2112728",
+   "suite": "AutoQuantumDynamics full regression suite"
+  },
+  "companion_package": {
+   "tests_total": 117,
+   "elapsed_s": 11.803,
+   "status": "OK",
+   "tests_skipped": null,
+   "job_id": "2112730",
+   "suite": "AutoQuantumPES companion package"
+  },
+  "independent_nn_validation": {
+   "job_id": "2112729",
+   "checks_passed": 55,
+   "checks_failed": 0,
+   "limitations_confirmed": 2,
+   "descriptor_permutation_equivariance_max_rel_dev": 2.0153637892609829e-16,
+   "descriptor_translation_rotation_reflection_max_rel_dev": 1.0076818946304915e-15,
+   "committee_energy_random_weights_max_rel_dev": 4.226167803844024e-15,
+   "committee_energy_trained_max_rel_dev": 1.0459903622926408e-15,
+   "per_atom_permutation_max_rel_dev": 1.230198428311581e-15,
+   "same_atom_swap_max_rel_dev": 4.226167803844024e-15,
+   "forces_permutation_max_rel_dev": 8.068723461601007e-16,
+   "forces_rotation_equivariance_max_rel_dev": 2.3290207073404265e-15,
+   "forces_sum_max_rel_dev": 8.068723455559973e-16,
+   "forces_vs_central_difference_random_weights_rel": 3.0404232907579407e-09,
+   "forces_vs_central_difference_trained_max_rel": 2.7929259313281617e-10,
+   "symbols_alignment_energy_max_rel_dev": 4.226167803844024e-15,
+   "symbols_alignment_forces_max_rel_dev": 5.450990270418493e-16,
+   "control_flat_mlp_change": 0.9173792938526546,
+   "misuse_without_symbols_change": 0.7589674384500119
+  }
+ },
+ "machine_learned_potential": {
+  "job_id": "2112729",
+  "checks_passed": 55,
+  "checks_failed": 0,
+  "limitations_confirmed": 2,
+  "descriptor_permutation_equivariance_max_rel_dev": 2.0153637892609829e-16,
+  "descriptor_translation_rotation_reflection_max_rel_dev": 1.0076818946304915e-15,
+  "committee_energy_random_weights_max_rel_dev": 4.226167803844024e-15,
+  "committee_energy_trained_max_rel_dev": 1.0459903622926408e-15,
+  "per_atom_permutation_max_rel_dev": 1.230198428311581e-15,
+  "same_atom_swap_max_rel_dev": 4.226167803844024e-15,
+  "forces_permutation_max_rel_dev": 8.068723461601007e-16,
+  "forces_rotation_equivariance_max_rel_dev": 2.3290207073404265e-15,
+  "forces_sum_max_rel_dev": 8.068723455559973e-16,
+  "forces_vs_central_difference_random_weights_rel": 3.0404232907579407e-09,
+  "forces_vs_central_difference_trained_max_rel": 2.7929259313281617e-10,
+  "symbols_alignment_energy_max_rel_dev": 4.226167803844024e-15,
+  "symbols_alignment_forces_max_rel_dev": 5.450990270418493e-16,
+  "control_flat_mlp_change": 0.9173792938526546,
+  "misuse_without_symbols_change": 0.7589674384500119
+ },
+ "he_li_penning": {
+  "system": "He*(2^3S, 2^3P, 2^1S) + Li(2s)",
+  "basis": "aug-cc-pVTZ+MTM",
+  "grid": {
+   "R_min_a0": 3.5,
+   "R_max_a0": 30.0,
+   "n_points": 31
+  },
+  "gamma_2sigma_max_meV": 7.570611589818761,
+  "gamma_2pi_max_meV": 3.5820881874364687,
+  "scattering_energies_K": [
+   1e-06,
+   2.2553470788848743e-06,
+   5.086590446234536e-06,
+   1.1472026904398771e-05,
+   2.5873402367724457e-05,
+   5.835350245086035e-05,
+   0.00013160740129524926,
+   0.00029682036807086984,
+   0.0006694329500821696,
+   0.0015098036484771052,
+   0.003405131248282565,
+   0.007679752814033689,
+   0.017320508075688777,
+   0.03906375729330656,
+   0.08810233090172666,
+   0.19870133464215783,
+   0.4481404746557166,
+   1.0107123104448514,
+   2.2795070569547784,
+   5.141079582200416,
+   11.59491881803038,
+   26.150566286152078,
+   58.97860328465837,
+   133.01722063476413,
+   300.0000000000001
+  ],
+  "channels": [
+   {
+    "channel": "2Sigma+ [He*(2^3S1)+Li(2s)]",
+    "g_spin": 0.3333333333333333,
+    "R_e_a0": 5.556,
+    "D_e_meV": 787.5230966841514,
+    "E_asym_Ha": -9.605670954403001,
+    "ICS_at_1uK_A2": 318.2726356690461,
+    "ICS_at_1K_A2": 4.813111593491604,
+    "ICS_at_300K_A2": 0.218972525795967,
+    "forward_backward_ratio": 8.6984682585066,
+    "product_energy_peak_K": 10.734745207480678
+   },
+   {
+    "channel": "2Pi [He*(2^3P)+Li(2s)]",
+    "g_spin": 0.6666666666666666,
+    "R_e_a0": 5.556,
+    "D_e_meV": 706.7311332246529,
+    "E_asym_Ha": -9.554068604030016,
+    "ICS_at_1uK_A2": 7554.807682433009,
+    "ICS_at_1K_A2": 21.073339919555213,
+    "ICS_at_300K_A2": 0.5650936410658898,
+    "forward_backward_ratio": 3.204792338458783,
+    "product_energy_peak_K": 58.89899987998373
+   },
+   {
+    "channel": "2Sigma+ [He*(2^1S0)+Li(2s)]",
+    "g_spin": 1.0,
+    "R_e_a0": 7.248,
+    "D_e_meV": 177.54215817804285,
+    "E_asym_Ha": -9.575012579670211,
+    "ICS_at_1uK_A2": 500.75400937498245,
+    "ICS_at_1K_A2": 45.96795851082419,
+    "ICS_at_300K_A2": 0.5741616788650897,
+    "forward_backward_ratio": 7.3443437611037155,
+    "product_energy_peak_K": 80.30533528998508
+   },
+   {
+    "channel": "2Sigma+ [He*(2^3P)+Li(2s)]",
+    "g_spin": 0.3333333333333333,
+    "R_e_a0": 6.5,
+    "D_e_meV": 449.3433072855115,
+    "E_asym_Ha": -9.554057107645306,
+    "ICS_at_1uK_A2": 24115.404145016113,
+    "ICS_at_1K_A2": 2.7837069569159016,
+    "ICS_at_300K_A2": 0.15837654301908607,
+    "forward_backward_ratio": 1.3149654504592603,
+    "product_energy_peak_K": 230.14968315999454
+   }
+  ]
+ },
+ "he2plus": {
+  "rows": [
+   {
+    "quantity": "n_max (l=1)",
+    "reference": "27",
+    "this_work": 27.07,
+    "unit": "dimensionless",
+    "deviation": "+0.07"
+   },
+   {
+    "quantity": "D_e(X 2Sigma_u+)",
+    "reference": "28710 K",
+    "this_work": 28752.8,
+    "unit": "K",
+    "deviation": "+0.14%"
+   },
+   {
+    "quantity": "D_e(A 2Sigma_g+)",
+    "reference": "~25 K",
+    "this_work": 24.62,
+    "unit": "K",
+    "deviation": "-1.5%"
+   },
+   {
+    "quantity": "homonuclear l=4 (g) resonance",
+    "reference": "1.53+-0.06 K",
+    "this_work": 1.49,
+    "unit": "K",
+    "deviation": "-0.04 K"
+   },
+   {
+    "quantity": "homonuclear l=6 (g)",
+    "reference": "3.2+-0.1 K",
+    "this_work": 3.41,
+    "unit": "K",
+    "deviation": "+0.21 K"
+   },
+   {
+    "quantity": "homonuclear l=7 (u)",
+    "reference": "6.1+-0.1 K",
+    "this_work": 6.12,
+    "unit": "K",
+    "deviation": "+0.02 K"
+   },
+   {
+    "quantity": "homonuclear l=8 (g)",
+    "reference": "16.6+-0.2 K",
+    "this_work": 16.04,
+    "unit": "K",
+    "deviation": "-0.56 K"
+   },
+   {
+    "quantity": "homonuclear l=11 (u) rate peak",
+    "reference": "31.5+-0.2 K",
+    "this_work": 29.93,
+    "unit": "K",
+    "deviation": "-1.57 K (5.0%)"
+   },
+   {
+    "quantity": "heteronuclear exothermic l=2",
+    "reference": "90+-11 mK",
+    "this_work": 0.082,
+    "unit": "K",
+    "deviation": "-0.008 K"
+   },
+   {
+    "quantity": "heteronuclear exothermic l=5",
+    "reference": "2.5+-0.1 K",
+    "this_work": 2.64,
+    "unit": "K",
+    "deviation": "+0.14 K"
+   },
+   {
+    "quantity": "heteronuclear exothermic l=6",
+    "reference": "6.5+-0.4 K",
+    "this_work": 7.1,
+    "unit": "K",
+    "deviation": "+0.60 K"
+   },
+   {
+    "quantity": "Delta E_iso",
+    "reference": "15.0+-0.1 K",
+    "this_work": 15.0466,
+    "unit": "K",
+    "deviation": "0.000 K (ab initio)"
+   },
+   {
+    "quantity": "k_L/2",
+    "reference": "4.04e-10 cm3/s",
+    "this_work": 4.042e-10,
+    "unit": "cm3/s",
+    "deviation": "+0.05%"
+   },
+   {
+    "quantity": "de Broglie wavelength (6.1 K)",
+    "reference": "0.9 nm",
+    "this_work": 0.886,
+    "unit": "nm",
+    "deviation": "-1.5%"
+   },
+   {
+    "quantity": "heteronuclear incident wavelength (0.09 K)",
+    "reference": "7.8 nm",
+    "this_work": 7.87,
+    "unit": "nm",
+    "deviation": "+0.9%"
+   },
+   {
+    "quantity": "heteronuclear outgoing wavelength (0.09 K)",
+    "reference": "0.6 nm",
+    "this_work": 0.606,
+    "unit": "nm",
+    "deviation": "+1.0%"
+   }
+  ]
+ },
+ "files": {
+  "results.csv": "all manuscript tables in long format (table,row_id,quantity,value,unit,note)",
+  "data/heli_feshbach_4channels.json": "He*+Li ab initio V*(R) and Gamma(R) arrays (31 R points)",
+  "data/heli_penning_dcs_ics.json": "He*+Li four-channel ICS, product-energy DCS and angular DCS arrays",
+  "data/he2plus_benchmarks.json": "He2+ benchmark table (Table 6)",
+  "data/nn_permutation_checks.json": "all 66 checks of the independent NN-layer validation job 2112729",
+  "data/validation_jobs.json": "test-suite counts and job identifiers",
+  "schema.json": "JSON Schema and data dictionary for the files above"
+ }
+}

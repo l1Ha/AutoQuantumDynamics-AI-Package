@@ -1,0 +1,39 @@
+{
+ "main_regression": {
+  "tests_total": 184,
+  "elapsed_s": 73.324,
+  "status": "OK",
+  "tests_skipped": 4,
+  "job_id": "2112728",
+  "suite": "AutoQuantumDynamics full regression suite"
+ },
+ "companion_package": {
+  "tests_total": 117,
+  "elapsed_s": 11.803,
+  "status": "OK",
+  "tests_skipped": null,
+  "job_id": "2112730",
+  "suite": "AutoQuantumPES companion package"
+ },
+ "independent_nn_validation": {
+  "job_id": "2112729",
+  "checks_passed": 55,
+  "checks_failed": 0,
+  "limitations_confirmed": 2,
+  "descriptor_permutation_equivariance_max_rel_dev": 2.0153637892609829e-16,
+  "descriptor_translation_rotation_reflection_max_rel_dev": 1.0076818946304915e-15,
+  "committee_energy_random_weights_max_rel_dev": 4.226167803844024e-15,
+  "committee_energy_trained_max_rel_dev": 1.0459903622926408e-15,
+  "per_atom_permutation_max_rel_dev": 1.230198428311581e-15,
+  "same_atom_swap_max_rel_dev": 4.226167803844024e-15,
+  "forces_permutation_max_rel_dev": 8.068723461601007e-16,
+  "forces_rotation_equivariance_max_rel_dev": 2.3290207073404265e-15,
+  "forces_sum_max_rel_dev": 8.068723455559973e-16,
+  "forces_vs_central_difference_random_weights_rel": 3.0404232907579407e-09,
+  "forces_vs_central_difference_trained_max_rel": 2.7929259313281617e-10,
+  "symbols_alignment_energy_max_rel_dev": 4.226167803844024e-15,
+  "symbols_alignment_forces_max_rel_dev": 5.450990270418493e-16,
+  "control_flat_mlp_change": 0.9173792938526546,
+  "misuse_without_symbols_change": 0.7589674384500119
+ }
+}

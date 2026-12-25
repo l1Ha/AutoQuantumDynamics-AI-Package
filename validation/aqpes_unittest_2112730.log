@@ -1,0 +1,98 @@
+# AutoQuantumPES 全套单元测试, SLURM 作业 2112730 (xc014, 2026-12-20), 环境 /scratch/lih/pyenv, 单线程 BLAS
+# 命令: python -m unittest discover -s tests    (stderr 在前, stdout 在后)
+--- stderr ---
+.....................................................................................................................
+----------------------------------------------------------------------
+Ran 117 tests in 11.803s
+
+OK
+--- stdout ---
+参考几何: 2 原子 (Ar Ar)
+后端: demo-lj {'backend': 'demo-lj'}
+  sampled 5/50
+  sampled 10/50
+  sampled 15/50
+  sampled 20/50
+  sampled 25/50
+  sampled 30/50
+  sampled 35/50
+  sampled 40/50
+  sampled 45/50
+  sampled 50/50
+已保存 50 个构型 → /tmp/tmpo_z67v6u/d.npz
+能量范围: [-0.009694, 0.051565] Hartree
+数据来源: {'backend': 'demo-lj'}
+训练点: 50, 特征维度: 6
+  Epoch    0/300 | train_loss: 8.583209e-03 | val_loss: 8.836613e-03
+  Epoch  100/300 | train_loss: 7.508525e-05 | val_loss: 1.220281e-04
+  Epoch  200/300 | train_loss: 1.349642e-05 | val_loss: 3.957277e-05
+能量 RMSE: 3.811e-04 Hartree (0.62% of span)
+梯度 RMSE: 2.825e-03 Hartree/Bohr
+模型已保存 → /tmp/tmpo_z67v6u/m.pkl
+用法: from aqpes.nn.model import PESNN; model = PESNN.load(path); model.predict(points)
+对称函数模式: 3 原子 ['O', 'H', 'H'], 40 构型, 委员会 2 成员
+描述符: r_cut = 5 Bohr, radial_etas = (0.02, 0.2, 1.0), angular_zetas = (1, 2)
+总能量 RMSE: 5.376e-03 Hartree (特征维度 12/中心)
+委员会已保存 → /tmp/tmpmfodxv7e/c.pkl (置换不变, OOD 不确定性: committee.std(coords))
+对称函数模式: 3 原子 ['He', 'H', 'H'], 12 构型, 委员会 1 成员
+描述符: r_cut = 20 Bohr, radial_etas = (0.01, 0.05), angular_zetas = (1,)
+总能量 RMSE: 4.207e-01 Hartree (特征维度 7/中心)
+委员会已保存 → /tmp/tmpdlercgjd/c.pkl (置换不变, OOD 不确定性: committee.std(coords))
+  Epoch    0/400 | train_loss: 3.290174e-01 | val_loss: 3.850771e-01
+  Epoch  100/400 | train_loss: 3.863775e-02 | val_loss: 3.450822e-02
+  Early stopping at epoch 109
+  Epoch    0/1200 | train_loss: 5.494905e-01 | val_loss: 5.991965e-01
+  Epoch  100/1200 | train_loss: 1.908443e-03 | val_loss: 2.992786e-03
+  Epoch  200/1200 | train_loss: 6.528626e-04 | val_loss: 8.190659e-04
+  Epoch  300/1200 | train_loss: 1.820310e-04 | val_loss: 2.679326e-04
+  Epoch  400/1200 | train_loss: 1.388334e-04 | val_loss: 1.948136e-04
+  Epoch  500/1200 | train_loss: 8.987065e-05 | val_loss: 1.364072e-04
+  Epoch  600/1200 | train_loss: 4.940920e-04 | val_loss: 5.398273e-04
+  Epoch  700/1200 | train_loss: 5.339152e-05 | val_loss: 8.833762e-05
+  Epoch  800/1200 | train_loss: 9.155989e-05 | val_loss: 1.267034e-04
+  Epoch  900/1200 | train_loss: 3.795314e-05 | val_loss: 6.908842e-05
+  Epoch 1000/1200 | train_loss: 3.230905e-05 | val_loss: 5.918490e-05
+  Epoch 1100/1200 | train_loss: 1.219112e-03 | val_loss: 1.232463e-03
+  Early stopping at epoch 1185
+  Epoch    0/1200 | train_loss: 1.892460e+00 | val_loss: 1.955760e+00
+  Epoch  100/1200 | train_loss: 2.605660e-03 | val_loss: 3.307292e-03
+  Epoch  200/1200 | train_loss: 4.551214e-04 | val_loss: 5.565359e-04
+  Epoch  300/1200 | train_loss: 2.915470e-04 | val_loss: 3.627399e-04
+  Epoch  400/1200 | train_loss: 7.151537e-04 | val_loss: 7.350981e-04
+  Epoch  500/1200 | train_loss: 1.651772e-04 | val_loss: 1.987075e-04
+  Epoch  600/1200 | train_loss: 1.521020e-04 | val_loss: 1.744219e-04
+  Epoch  700/1200 | train_loss: 3.864673e-04 | val_loss: 3.940238e-04
+  Epoch  800/1200 | train_loss: 9.666844e-05 | val_loss: 1.088541e-04
+  Epoch  900/1200 | train_loss: 9.958067e-05 | val_loss: 1.080933e-04
+  Epoch 1000/1200 | train_loss: 7.319320e-05 | val_loss: 8.100190e-05
+  Epoch 1100/1200 | train_loss: 6.654278e-05 | val_loss: 7.353100e-05
+  Epoch    0/300 | train_loss: 5.112109e-01 | val_loss: 4.657469e-01
+  Epoch  100/300 | train_loss: 2.712097e-03 | val_loss: 1.316090e-03
+  Early stopping at epoch 199
+  Epoch    0/2000 | train_loss: 5.363466e-01 | val_loss: 5.275306e-01
+  Epoch  100/2000 | train_loss: 6.500711e-03 | val_loss: 6.729564e-03
+  Epoch  200/2000 | train_loss: 1.314219e-03 | val_loss: 1.368865e-03
+  Epoch  300/2000 | train_loss: 4.369778e-04 | val_loss: 4.365106e-04
+  Epoch  400/2000 | train_loss: 3.835811e-04 | val_loss: 3.797198e-04
+  Epoch  500/2000 | train_loss: 3.498750e-04 | val_loss: 3.456476e-04
+  Epoch  600/2000 | train_loss: 3.239206e-04 | val_loss: 3.186767e-04
+  Epoch  700/2000 | train_loss: 3.026879e-04 | val_loss: 2.963761e-04
+  Epoch  800/2000 | train_loss: 2.846796e-04 | val_loss: 2.774791e-04
+  Epoch  900/2000 | train_loss: 2.689414e-04 | val_loss: 2.610642e-04
+  Epoch 1000/2000 | train_loss: 2.548493e-04 | val_loss: 2.464866e-04
+  Epoch 1100/2000 | train_loss: 2.419909e-04 | val_loss: 2.333050e-04
+  Epoch 1200/2000 | train_loss: 2.300778e-04 | val_loss: 2.212052e-04
+  Epoch 1300/2000 | train_loss: 2.188922e-04 | val_loss: 2.099491e-04
+  Epoch 1400/2000 | train_loss: 2.082601e-04 | val_loss: 1.993504e-04
+  Epoch 1500/2000 | train_loss: 2.028809e-04 | val_loss: 1.947378e-04
+  Epoch 1600/2000 | train_loss: 1.925642e-04 | val_loss: 1.841798e-04
+  Epoch 1700/2000 | train_loss: 1.828326e-04 | val_loss: 1.745041e-04
+  Epoch 1800/2000 | train_loss: 1.849311e-04 | val_loss: 1.739060e-04
+  Early stopping at epoch 1836
+  Epoch    0/600 | train_loss: 5.154017e+01 | val_loss: 4.152375e+01
+  Epoch  100/600 | train_loss: 1.080203e-01 | val_loss: 6.635557e-02
+  Epoch  200/600 | train_loss: 8.151264e-02 | val_loss: 4.614859e-02
+  Epoch  300/600 | train_loss: 6.038602e-02 | val_loss: 3.426485e-02
+  Epoch  400/600 | train_loss: 4.490392e-02 | val_loss: 2.552428e-02
+  Epoch  500/600 | train_loss: 3.386480e-02 | val_loss: 1.927425e-02
+EXIT_UT=0

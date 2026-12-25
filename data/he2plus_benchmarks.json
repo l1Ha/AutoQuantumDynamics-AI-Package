@@ -1,0 +1,117 @@
+{
+ "source": "he2_ion_atom_dynamics/REPORT.md, section 1 (SSOT table); converged CBS values",
+ "rows": [
+  {
+   "quantity": "n_max (l=1)",
+   "reference": "27",
+   "this_work": 27.07,
+   "unit": "dimensionless",
+   "deviation": "+0.07"
+  },
+  {
+   "quantity": "D_e(X 2Sigma_u+)",
+   "reference": "28710 K",
+   "this_work": 28752.8,
+   "unit": "K",
+   "deviation": "+0.14%"
+  },
+  {
+   "quantity": "D_e(A 2Sigma_g+)",
+   "reference": "~25 K",
+   "this_work": 24.62,
+   "unit": "K",
+   "deviation": "-1.5%"
+  },
+  {
+   "quantity": "homonuclear l=4 (g) resonance",
+   "reference": "1.53+-0.06 K",
+   "this_work": 1.49,
+   "unit": "K",
+   "deviation": "-0.04 K"
+  },
+  {
+   "quantity": "homonuclear l=6 (g)",
+   "reference": "3.2+-0.1 K",
+   "this_work": 3.41,
+   "unit": "K",
+   "deviation": "+0.21 K"
+  },
+  {
+   "quantity": "homonuclear l=7 (u)",
+   "reference": "6.1+-0.1 K",
+   "this_work": 6.12,
+   "unit": "K",
+   "deviation": "+0.02 K"
+  },
+  {
+   "quantity": "homonuclear l=8 (g)",
+   "reference": "16.6+-0.2 K",
+   "this_work": 16.04,
+   "unit": "K",
+   "deviation": "-0.56 K"
+  },
+  {
+   "quantity": "homonuclear l=11 (u) rate peak",
+   "reference": "31.5+-0.2 K",
+   "this_work": 29.93,
+   "unit": "K",
+   "deviation": "-1.57 K (5.0%)"
+  },
+  {
+   "quantity": "heteronuclear exothermic l=2",
+   "reference": "90+-11 mK",
+   "this_work": 0.082,
+   "unit": "K",
+   "deviation": "-0.008 K"
+  },
+  {
+   "quantity": "heteronuclear exothermic l=5",
+   "reference": "2.5+-0.1 K",
+   "this_work": 2.64,
+   "unit": "K",
+   "deviation": "+0.14 K"
+  },
+  {
+   "quantity": "heteronuclear exothermic l=6",
+   "reference": "6.5+-0.4 K",
+   "this_work": 7.1,
+   "unit": "K",
+   "deviation": "+0.60 K"
+  },
+  {
+   "quantity": "Delta E_iso",
+   "reference": "15.0+-0.1 K",
+   "this_work": 15.0466,
+   "unit": "K",
+   "deviation": "0.000 K (ab initio)"
+  },
+  {
+   "quantity": "k_L/2",
+   "reference": "4.04e-10 cm3/s",
+   "this_work": 4.042e-10,
+   "unit": "cm3/s",
+   "deviation": "+0.05%"
+  },
+  {
+   "quantity": "de Broglie wavelength (6.1 K)",
+   "reference": "0.9 nm",
+   "this_work": 0.886,
+   "unit": "nm",
+   "deviation": "-1.5%"
+  },
+  {
+   "quantity": "heteronuclear incident wavelength (0.09 K)",
+   "reference": "7.8 nm",
+   "this_work": 7.87,
+   "unit": "nm",
+   "deviation": "+0.9%"
+  },
+  {
+   "quantity": "heteronuclear outgoing wavelength (0.09 K)",
+   "reference": "0.6 nm",
+   "this_work": 0.606,
+   "unit": "nm",
+   "deviation": "+1.0%"
+  }
+ ]
+}

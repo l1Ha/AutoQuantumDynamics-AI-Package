@@ -1,0 +1,155 @@
+table,row_id,quantity,value,unit,note
+Table 2,2.1,Determinant Hamiltonian: Slater-Condon kernel vs independent FCI,16/16; ERIs 2.6e-15; eigenvalues <= 3e-11 Ha,,electronic-structure verification
+Table 2,2.2,"Mean field: RHF/cc-pVDZ vs literature (H2O, N2, H2)","+0.019, +0.117, -0.005 mHa",,electronic-structure verification
+Table 2,2.3,Correlation: CCSD vs FCI (2-electron identity),H2 0.0000 mHa; LiH 0.0108 mHa,,electronic-structure verification
+Table 2,2.4,"Gradients: analytic vs central differences (RHF, MP2, CCSD, CCSD(T))","4.1, 3.0, 3.5, 3.5 x1e-7 Ha/Bohr",,electronic-structure verification
+Table 2,2.5,"Active space: AVAS closed-shell identity (CAS(3,6), CI dim. 1)",E = E_RHF to 8.5e-14 Ha,,electronic-structure verification
+Table 2,2.6,Active space: AVAS + CASSCF on H2O,-76.0652 -> -76.0797 Ha,,electronic-structure verification
+Table 2,2.7,Selected CI: sci vs dense FCI (tight thresholds),< 1e-6 Ha,,electronic-structure verification
+Table 2,2.8,"Large CI: CASCI(14,14)/cc-pVDZ, dense dim. 1.18e7",9 s,,electronic-structure verification
+Table 2,2.9,SA-CASSCF: SA(2) vs FCI singlets (complete space),8.9e-16 / 3.3e-16 Ha,,electronic-structure verification
+Table 2,2.10,SA-CASSCF: LiH avoided-crossing scan,gap 1.5835 eV at 5.60 Bohr; min. CI overlap 0.999895,,electronic-structure verification
+Table 2,2.11,"NEVPT2: error vs FCI (H2, LiH)",16.49->5.81; 0.36->0.10; 14.64->5.79; 8.52->3.16 mHa,,electronic-structure verification
+Table 2,2.12,Composite CBS: formula reconstruction; vs cc-pV5Z (H2O),"0 / 2.2e-16; HF 9.4e-4, corr. 6.9e-3 Ha",,electronic-structure verification
+Table 2,2.13,Composite CBS: H2 bond length,0.7414 A (0.003%),,electronic-structure verification
+Table 2,2.14,TD-DFT: H2O lowest excitation; H2 B state,7.605 eV (2.8%); 12.63 eV (1.0%),,electronic-structure verification
+Table 2,2.15,EOM-CCSD: H2/aug-cc-pVDZ excitation vs FCI,0.000 eV,,electronic-structure verification
+Table 2,2.16,Spin-orbit: hydrogenic zeta ratio; 2P splitting,0.99997; 5.84348 vs 5.84366 cm-1,,electronic-structure verification
+Table 2,2.17,"Spin-orbit: atomic 2P vs experiment (F, Cl, Br)","1.457, 1.117, 0.996",,electronic-structure verification
+Table 2,2.18,Solvation: eps->1 limit; PCM analytic gradient vs FD,0.000000; 4.4e-7,,electronic-structure verification
+Table 2,2.19,Solvation: Li+ Born scaling; SMD CH4/water,radius 2.184 A; +2.19 vs +1.95 kcal/mol,,electronic-structure verification
+Table 2,2.20,Optimisation: H2/CCSD(T)/cc-pVQZ,0.7417 A (lit. 0.7417),,electronic-structure verification
+Table 2,2.21,Frequencies: H2O/MP2/cc-pVDZ vs experiment,1.86% (0 imaginary),,electronic-structure verification
+Table 2,2.22,CI-NEB: LEPS analytic barrier; H3/CCSD,2.9961 eV (0.00%); 10.241 kcal/mol,,electronic-structure verification
+Table 2,2.23,CI-NEB: saddle-point criterion (H3),"exactly one imaginary frequency, -1464.6 cm-1",,electronic-structure verification
+Table 2,2.24,IRC: LEPS both directions,"dE = -0.0900 Ha, monotone, mirror-symmetric",,electronic-structure verification
+Table 2,2.25,"X2C: vs exact Dirac (H, He+)","0.4%, 1.0%",,electronic-structure verification
+Table 2,2.26,Metastable states: He*(2^3S) excitation energy; Li ionisation energy,+0.27%; -0.40%,,electronic-structure verification
+Table 2,2.27,Metastable states: HeLi+ well depth,78.3+-0.6 vs 76-78 meV,,electronic-structure verification
+Table 3,3.1,"A: triatomic test system (r_cut = 30): 描述符置换等变性 (全部 6 个置换, 逐中心比较)",1.6238672909313646e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.2,A: triatomic test system (r_cut = 30): 平移不变,8.119336454656823e-17,relative deviation (dimensionless),status=PASS;
+Table 3,3.3,A: triatomic test system (r_cut = 30): 真旋转不变,5.683535518259776e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.4,A: triatomic test system (r_cut = 30): 反射不变 (描述符不区分对映体),8.119336454656822e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.5,"A: tetra-atomic test system (r_cut = 12): 描述符置换等变性 (全部 24 个置换, 逐中心比较)",0.0,relative deviation (dimensionless),status=PASS;
+Table 3,3.6,A: tetra-atomic test system (r_cut = 12): 平移不变,5.589234998514367e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.7,A: tetra-atomic test system (r_cut = 12): 真旋转不变,7.452313331352488e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.8,A: tetra-atomic test system (r_cut = 12): 反射不变 (描述符不区分对映体),5.589234998514367e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.9,B: 随机权重委员会 (triatomic test system): 总能量置换不变 (全部 6 个置换),4.226167803844024e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.10,B: 随机权重委员会 (triatomic test system): 逐原子能量只被置换,5.803073172450472e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.11,"B: 随机权重委员会 (triatomic test system): 同种原子交换 (元素序列不变, 同一个对象直接调用)",4.226167803844024e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.12,B: 随机权重委员会 (triatomic test system): 平移不变,4.050077478683857e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.13,B: 随机权重委员会 (triatomic test system): 真旋转不变,4.402258129004192e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.14,B: 训练后的委员会 (tetra-atomic test system): 总能量置换不变 (全部 24 个置换),2.9675607100901925e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.15,B: 训练后的委员会 (tetra-atomic test system): 逐原子能量只被置换,0.0,relative deviation (dimensionless),status=PASS;
+Table 3,3.16,B: 训练后的委员会 (tetra-atomic test system): 平移不变,1.8547254438063702e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.17,B: 训练后的委员会 (tetra-atomic test system): 真旋转不变,6.677011597702932e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.18,"B: triatomic test system: 对照 — 展平描述符 + 普通 MLP, 同种原子交换",0.9173792938526546,relative deviation (dimensionless),"status=PASS; 应当改变: 不变性来自原子能量求和, 不是描述符"
+Table 3,3.19,B: triatomic test system: 误用 — 坐标置换而元素序列不动 (取改变最小的一次),0.7589674384500119,relative deviation (dimensionless),"status=PASS; 应当改变: 委员会绑定元素序列, 标记置换必须同步重排 symbols"
+Table 3,3.20,"C: 默认 r_cut 下 He 中心的特征 (R = 6.0-20.0 a0, 最近 He-H 距离 5.30 a0)",0.0,relative deviation (dimensionless),status=CONFIRMED; 0 = He 周围没有任何邻居进入描述符
+Table 3,3.21,C: 两个 H 的特征随 R 与 theta 的变化 (最大全距),3.3306690738754696e-16,relative deviation (dimensionless),"status=CONFIRMED; 判据: <= 1e-12 (相对) = 10 个几何的特征相同到舍入, 委员会给出同一个能量"
+Table 3,3.22,"C: 边界 — 共线 R = 5.5 a0 (近端 H 在 4.80 a0, 刚进入截断) 的 He 中心特征",0.003959176642364052,relative deviation (dimensionless),status=INFO; 平滑截断在这一点只剩千分之几
+Table 3,3.23,"D[R6] R >= 6 a0: 测试 RMSE, 全域 (300 点)",3.0810877191002364,relative deviation (dimensionless),status=INFO;
+Table 3,3.24,"D[R6] R >= 6 a0: 测试 RMSE, 阱区 8-16 a0",3.1067230560564156,relative deviation (dimensionless),status=INFO; 28% of 阱深
+Table 3,3.25,D[R6] R >= 6 a0: 阱区最大绝对误差,11.243048870650298,relative deviation (dimensionless),status=INFO; 102% of 阱深
+Table 3,3.26,"D[R6] R >= 6 a0: 测试 RMSE, R > 20 a0",1.0221508043308243,relative deviation (dimensionless),status=INFO; 9% of 阱深
+Table 3,3.27,"D[R7] R >= 7 a0: 测试 RMSE, 全域 (300 点)",0.7426366007990831,relative deviation (dimensionless),status=INFO;
+Table 3,3.28,"D[R7] R >= 7 a0: 测试 RMSE, 阱区 8-16 a0",0.6476731250830124,relative deviation (dimensionless),status=INFO; 6% of 阱深
+Table 3,3.29,D[R7] R >= 7 a0: 阱区最大绝对误差,3.0672507574122676,relative deviation (dimensionless),status=INFO; 28% of 阱深
+Table 3,3.30,"D[R7] R >= 7 a0: 测试 RMSE, R > 20 a0",0.40655304226210653,relative deviation (dimensionless),status=INFO; 4% of 阱深
+Table 3,3.31,D[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 总能量置换不变 (全部 6 个置换),7.13706911720851e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.32,D[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 逐原子能量只被置换,9.000286134972419e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.33,"D[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 同种原子交换 (元素序列不变, 同一个对象直接调用)",7.13706911720851e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.34,D[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 平移不变,1.7924146184770234e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.35,D[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 真旋转不变,2.033575858053931e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.36,D[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 总能量置换不变 (全部 6 个置换),1.0459903622926408e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.37,D[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 逐原子能量只被置换,1.230198428311581e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.38,"D[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 同种原子交换 (元素序列不变, 同一个对象直接调用)",1.0297734574508943e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.39,D[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 平移不变,1.1919425058683587e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.40,D[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 真旋转不变,4.021792400753102e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.41,"D: triatomic test system (r_cut = 35): 描述符置换等变性 (全部 6 个置换, 逐中心比较)",2.0153637892609829e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.42,D: triatomic test system (r_cut = 35): 平移不变,7.0537732624134405e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.43,D: triatomic test system (r_cut = 35): 真旋转不变,1.0076818946304915e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.44,D: triatomic test system (r_cut = 35): 反射不变 (描述符不区分对映体),1.0076818946304915e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.45,E: 随机权重委员会 (triatomic test system): 解析力 vs 中心差分 (最大偏差 / 力的量级 3.225e-03),3.0404232907579407e-09,relative deviation (dimensionless),status=PASS;
+Table 3,3.46,E: 随机权重委员会 (triatomic test system): 力的旋转等变,2.3290207073404265e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.47,E: 随机权重委员会 (triatomic test system): 对原子求和为 0 (平移不变),8.068723455559973e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.48,E: 随机权重委员会 (triatomic test system): 力在全部 3! 个标记置换下随原子一起置换,8.068723461601007e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.49,"E: 随机权重委员会 (triatomic test system): predict(coords, symbols=...) 在全部 3! 个置换下",4.226167803844024e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.50,"E: 随机权重委员会 (triatomic test system): forces(coords, symbols=...) 还原顺序后在全部 3! 个置换下",5.379148974400669e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.51,E: 训练后的委员会 (tetra-atomic test system): 解析力 vs 中心差分 (最大偏差 / 力的量级 2.646e+00),1.9435064921740756e-10,relative deviation (dimensionless),status=PASS;
+Table 3,3.52,E: 训练后的委员会 (tetra-atomic test system): 力的旋转等变,1.0273238286403647e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.53,E: 训练后的委员会 (tetra-atomic test system): 对原子求和为 0 (平移不变),4.039104030299888e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.54,E: 训练后的委员会 (tetra-atomic test system): 力在全部 4! 个标记置换下随原子一起置换,5.035766063482112e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.55,E[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 解析力 vs 中心差分 (最大偏差 / 力的量级 8.214e+02),2.35935300714816e-10,relative deviation (dimensionless),status=PASS;
+Table 3,3.56,E[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 力的旋转等变,1.5327329590452507e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.57,E[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 对原子求和为 0 (平移不变),1.3840924212174788e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.58,E[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: 力在全部 3! 个标记置换下随原子一起置换,3.6981219372920946e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.59,"E[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: predict(coords, symbols=...) 在全部 3! 个置换下",7.13706911720851e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.60,"E[R6]: 训练后的 triatomic test system (r_cut = 35) 委员会: forces(coords, symbols=...) 还原顺序后在全部 3! 个置换下",3.611616160981168e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.61,E[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 解析力 vs 中心差分 (最大偏差 / 力的量级 2.908e+02),2.7929259313281617e-10,relative deviation (dimensionless),status=PASS;
+Table 3,3.62,E[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 力的旋转等变,1.6486210528430186e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.63,E[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 对原子求和为 0 (平移不变),2.931625019850656e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.64,E[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: 力在全部 3! 个标记置换下随原子一起置换,5.542603552274265e-16,relative deviation (dimensionless),status=PASS;
+Table 3,3.65,"E[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: predict(coords, symbols=...) 在全部 3! 个置换下",1.0297734574508943e-15,relative deviation (dimensionless),status=PASS;
+Table 3,3.66,"E[R7]: 训练后的 triatomic test system (r_cut = 35) 委员会: forces(coords, symbols=...) 还原顺序后在全部 3! 个置换下",5.450990270418493e-16,relative deviation (dimensionless),status=PASS;
+Table 4,4.1,1D Eckart barrier: wavepacket vs analytic transmission (3 energies x 3 grids),error < 4e-4,,wavepacket / scattering verification
+Table 4,4.2,"Separable 2D Eckart vs energy-weighted 1D reference (E = 0.02, 0.04)","difference 0.002, 0.004",,wavepacket / scattering verification
+Table 4,4.3,Harmonic ground state stationarity (126 steps),density drift < 4e-6,,wavepacket / scattering verification
+Table 4,4.4,Probability identity (all propagation tests),~1e-9,,wavepacket / scattering verification
+Table 4,4.5,Initial-state/CAP overlap guard,error above 1e-4,,wavepacket / scattering verification
+Table 4,4.6,Wigner threshold scaling,ratio 2.0 (exact sqrt2 energy scaling),,wavepacket / scattering verification
+Table 4,4.7,"S-matrix unitarity, real potential",machine precision,,wavepacket / scattering verification
+Table 4,4.8,CG unitarity / selection rules / parity,exact to tolerance,,wavepacket / scattering verification
+Table 4,4.9,Torch vs NumPy propagator (float64),~1e-6,,wavepacket / scattering verification
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],g_spin,0.3333333333333333,dimensionless,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],R_e_a0,5.556,a0,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],D_e_meV,787.5230966841514,meV,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],E_asym_Ha,-9.605670954403001,Ha,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],ICS_at_1uK_A2,318.2726356690461,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],ICS_at_1K_A2,4.813111593491604,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],ICS_at_300K_A2,0.218972525795967,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],forward_backward_ratio,8.6984682585066,dimensionless,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3S1)+Li(2s)],product_energy_peak_K,10.734745207480678,K,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],g_spin,0.6666666666666666,dimensionless,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],R_e_a0,5.556,a0,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],D_e_meV,706.7311332246529,meV,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],E_asym_Ha,-9.554068604030016,Ha,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],ICS_at_1uK_A2,7554.807682433009,A^2,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],ICS_at_1K_A2,21.073339919555213,A^2,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],ICS_at_300K_A2,0.5650936410658898,A^2,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],forward_backward_ratio,3.204792338458783,dimensionless,He*+Li four-channel scattering
+Table 5,2Pi [He*(2^3P)+Li(2s)],product_energy_peak_K,58.89899987998373,K,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],g_spin,1.0,dimensionless,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],R_e_a0,7.248,a0,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],D_e_meV,177.54215817804285,meV,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],E_asym_Ha,-9.575012579670211,Ha,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],ICS_at_1uK_A2,500.75400937498245,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],ICS_at_1K_A2,45.96795851082419,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],ICS_at_300K_A2,0.5741616788650897,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],forward_backward_ratio,7.3443437611037155,dimensionless,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^1S0)+Li(2s)],product_energy_peak_K,80.30533528998508,K,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],g_spin,0.3333333333333333,dimensionless,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],R_e_a0,6.5,a0,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],D_e_meV,449.3433072855115,meV,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],E_asym_Ha,-9.554057107645306,Ha,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],ICS_at_1uK_A2,24115.404145016113,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],ICS_at_1K_A2,2.7837069569159016,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],ICS_at_300K_A2,0.15837654301908607,A^2,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],forward_backward_ratio,1.3149654504592603,dimensionless,He*+Li four-channel scattering
+Table 5,2Sigma+ [He*(2^3P)+Li(2s)],product_energy_peak_K,230.14968315999454,K,He*+Li four-channel scattering
+Table 6,6.1,n_max (l=1),27.07,dimensionless,reference=27; deviation=+0.07
+Table 6,6.2,D_e(X 2Sigma_u+),28752.8,K,reference=28710 K; deviation=+0.14%
+Table 6,6.3,D_e(A 2Sigma_g+),24.62,K,reference=~25 K; deviation=-1.5%
+Table 6,6.4,homonuclear l=4 (g) resonance,1.49,K,reference=1.53+-0.06 K; deviation=-0.04 K
+Table 6,6.5,homonuclear l=6 (g),3.41,K,reference=3.2+-0.1 K; deviation=+0.21 K
+Table 6,6.6,homonuclear l=7 (u),6.12,K,reference=6.1+-0.1 K; deviation=+0.02 K
+Table 6,6.7,homonuclear l=8 (g),16.04,K,reference=16.6+-0.2 K; deviation=-0.56 K
+Table 6,6.8,homonuclear l=11 (u) rate peak,29.93,K,reference=31.5+-0.2 K; deviation=-1.57 K (5.0%)
+Table 6,6.9,heteronuclear exothermic l=2,0.082,K,reference=90+-11 mK; deviation=-0.008 K
+Table 6,6.10,heteronuclear exothermic l=5,2.64,K,reference=2.5+-0.1 K; deviation=+0.14 K
+Table 6,6.11,heteronuclear exothermic l=6,7.1,K,reference=6.5+-0.4 K; deviation=+0.60 K
+Table 6,6.12,Delta E_iso,15.0466,K,reference=15.0+-0.1 K; deviation=0.000 K (ab initio)
+Table 6,6.13,k_L/2,4.042e-10,cm3/s,reference=4.04e-10 cm3/s; deviation=+0.05%
+Table 6,6.14,de Broglie wavelength (6.1 K),0.886,nm,reference=0.9 nm; deviation=-1.5%
+Table 6,6.15,heteronuclear incident wavelength (0.09 K),7.87,nm,reference=7.8 nm; deviation=+0.9%
+Table 6,6.16,heteronuclear outgoing wavelength (0.09 K),0.606,nm,reference=0.6 nm; deviation=+1.0%

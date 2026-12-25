@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/l1Ha/AutoQuantumDynamics-AI-Package/main/schema.json",
+  "title": "AutoQuantumDynamics AI data package — schema and data dictionary",
+  "description": "Describes the machine-readable files of the AI data package accompanying the AIResearch manuscript 'AutoQuantumDynamics: a verification-first platform from ab initio potential energy surfaces to quantum scattering observables'. Top-level keys name the files; their values are JSON Schemas / dictionaries.",
+  "type": "object",
+  "properties": {
+    "metrics.json": { "$ref": "#/$defs/metrics" },
+    "results.csv": { "$ref": "#/$defs/results_csv" },
+    "data/heli_feshbach_4channels.json": { "$ref": "#/$defs/heli_feshbach" },
+    "data/heli_penning_dcs_ics.json": { "$ref": "#/$defs/heli_penning" },
+    "data/he2plus_benchmarks.json": { "$ref": "#/$defs/he2plus" },
+    "data/nn_permutation_checks.json": { "$ref": "#/$defs/nn_checks" },
+    "data/validation_jobs.json": { "$ref": "#/$defs/validation_jobs" }
+  },
+  "$defs": {
+    "metrics": {
+      "type": "object",
+      "required": ["schema_version", "article", "software_validation", "machine_learned_potential", "he_li_penning", "he2plus", "files"],
+      "properties": {
+        "schema_version": { "type": "string" },
+        "article": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string" },
+            "journal": { "type": "string" },
+            "paper_license": { "type": "string" }
+          }
+        },
+        "software_validation": {
+          "type": "object",
+          "properties": {
+            "main_regression": { "$ref": "#/$defs/test_suite" },
+            "companion_package": { "$ref": "#/$defs/test_suite" },
+            "independent_nn_validation": { "$ref": "#/$defs/nn_metrics" }
+          }
+        },
+        "machine_learned_potential": { "$ref": "#/$defs/nn_metrics" },
+        "he_li_penning": {
+          "type": "object",
+          "properties": {
+            "system": { "type": "string" },
+            "basis": { "type": "string" },
+            "grid": {
+              "type": "object",
+              "properties": {
+                "R_min_a0": { "type": "number" },
+                "R_max_a0": { "type": "number" },
+                "n_points": { "type": "integer" }
+              }
+            },
+            "gamma_2sigma_max_meV": { "type": "number" },
+            "gamma_2pi_max_meV": { "type": "number" },
+            "scattering_energies_K": { "type": "array", "items": { "type": "number" } },
+            "channels": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "channel": { "type": "string" },
+                  "g_spin": { "type": "number" },
+                  "R_e_a0": { "type": "number" },
+                  "D_e_meV": { "type": "number" },
+                  "E_asym_Ha": { "type": "number" },
+                  "ICS_at_1uK_A2": { "type": "number" },
+                  "ICS_at_1K_A2": { "type": "number" },
+                  "ICS_at_300K_A2": { "type": "number" },
+                  "forward_backward_ratio": { "type": "number" },
+                  "product_energy_peak_K": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "he2plus": { "$ref": "#/$defs/he2plus" },
+        "files": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "test_suite": {
+      "type": "object",
+      "properties": {
+        "tests_total": { "type": "integer" },
+        "elapsed_s": { "type": "number" },
+        "status": { "type": "string", "enum": ["OK", "FAILED"] },
+        "tests_skipped": { "type": ["integer", "null"] },
+        "job_id": { "type": "string" },
+        "suite": { "type": "string" }
+      }
+    },
+    "nn_metrics": {
+      "type": "object",
+      "description": "Relative deviations are max|delta| / max|.| (dimensionless). All values are taken from the independent validation job 2112729 (55 PASS, 0 FAIL, 2 confirmed limitations).",
+      "properties": {
+        "job_id": { "type": "string" },
+        "checks_passed": { "type": "integer" },
+        "checks_failed": { "type": "integer" },
+        "limitations_confirmed": { "type": "integer" },
+        "descriptor_permutation_equivariance_max_rel_dev": { "type": "number" },
+        "descriptor_translation_rotation_reflection_max_rel_dev": { "type": "number" },
+        "committee_energy_random_weights_max_rel_dev": { "type": "number" },
+        "committee_energy_trained_max_rel_dev": { "type": "number" },
+        "per_atom_permutation_max_rel_dev": { "type": "number" },
+        "same_atom_swap_max_rel_dev": { "type": "number" },
+        "forces_permutation_max_rel_dev": { "type": "number" },
+        "forces_rotation_equivariance_max_rel_dev": { "type": "number" },
+        "forces_sum_max_rel_dev": { "type": "number" },
+        "forces_vs_central_difference_random_weights_rel": { "type": "number" },
+        "forces_vs_central_difference_trained_max_rel": { "type": "number" },
+        "symbols_alignment_energy_max_rel_dev": { "type": "number" },
+        "symbols_alignment_forces_max_rel_dev": { "type": "number" },
+        "control_flat_mlp_change": { "type": "number" },
+        "misuse_without_symbols_change": { "type": "number" }
+      }
+    },
+    "results_csv": {
+      "type": "object",
+      "description": "results.csv — long-format table of all manuscript tables (154 rows).",
+      "properties": {
+        "columns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "description": { "type": "string" }
+            }
+          },
+          "default": [
+            { "name": "table", "description": "manuscript table identifier: 'Table 2' (electronic-structure verification), 'Table 3' (machine-learned layer), 'Table 4' (wavepacket/scattering verification), 'Table 5' (He*+Li channels), 'Table 6' (He2+ benchmarks)" },
+            { "name": "row_id", "description": "row identifier inside the table; for Table 5 it is the channel label" },
+            { "name": "quantity", "description": "name of the quantity (Table 5) or benchmark description (Tables 2-4) or quantity (Table 6)" },
+            { "name": "value", "description": "numeric value or result string exactly as printed in the manuscript" },
+            { "name": "unit", "description": "unit of the value (empty for string entries)" },
+            { "name": "note", "description": "category / status / reference+deviation (Table 6)" }
+          ]
+        },
+        "table5_quantities": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": ["g_spin", "R_e_a0", "D_e_meV", "E_asym_Ha", "ICS_at_1uK_A2", "ICS_at_1K_A2", "ICS_at_300K_A2", "forward_backward_ratio", "product_energy_peak_K"]
+        }
+      }
+    },
+    "heli_feshbach": {
+      "type": "object",
+      "description": "He*+Li ab initio potentials and widths (31 points, R = 3.5-30 a0).",
+      "properties": {
+        "system": { "type": "string" },
+        "basis": { "type": "string" },
+        "r_grid_a0": { "type": "array", "items": { "type": "number" }, "minItems": 31, "maxItems": 31 },
+        "n_points": { "type": "integer" },
+        "quantities": { "type": "object", "additionalProperties": { "type": "string" } },
+        "v_2sigma_3s_mev": { "type": "array", "items": { "type": "number" } },
+        "v_2pi_mev": { "type": "array", "items": { "type": "number" } },
+        "v_2sigma_3p_mev": { "type": "array", "items": { "type": "number" } },
+        "v_2sigma_1s_mev": { "type": "array", "items": { "type": "number" } },
+        "v_ion_mev": { "type": "array", "items": { "type": "number" } },
+        "gamma_2sigma_mev": { "type": "array", "items": { "type": "number" } },
+        "gamma_2pi_mev": { "type": "array", "items": { "type": "number" } },
+        "e_2sigma_3s": { "type": "array", "items": { "type": "number" } },
+        "e_2pi": { "type": "array", "items": { "type": "number" } },
+        "e_2sigma_1s": { "type": "array", "items": { "type": "number" } },
+        "e_2sigma_3p": { "type": "array", "items": { "type": "number" } },
+        "e_ion": { "type": "array", "items": { "type": "number" } }
+      }
+    },
+    "heli_penning": {
+      "type": "object",
+      "description": "He*+Li four-channel scattering arrays.",
+      "properties": {
+        "system": { "type": "string" },
+        "energies_K": { "type": "array", "items": { "type": "number" } },
+        "product_energies_K": { "type": "array", "items": { "type": "number" } },
+        "theta_deg": { "type": "array", "items": { "type": "number" } },
+        "quantities": { "type": "object", "additionalProperties": { "type": "string" } },
+        "ics_ch1": { "type": "array", "items": { "type": "number" } },
+        "ics_ch2": { "type": "array", "items": { "type": "number" } },
+        "ics_ch3": { "type": "array", "items": { "type": "number" } },
+        "ics_ch4": { "type": "array", "items": { "type": "number" } },
+        "ics_total": { "type": "array", "items": { "type": "number" } },
+        "dcs_e_ch1": { "type": "array", "items": { "type": "number" } },
+        "dcs_e_ch2": { "type": "array", "items": { "type": "number" } },
+        "dcs_e_ch3": { "type": "array", "items": { "type": "number" } },
+        "dcs_e_ch4": { "type": "array", "items": { "type": "number" } },
+        "dcs_ang_ch1": { "type": "array", "items": { "type": "number" } },
+        "dcs_ang_ch2": { "type": "array", "items": { "type": "number" } },
+        "dcs_ang_ch3": { "type": "array", "items": { "type": "number" } },
+        "dcs_ang_ch4": { "type": "array", "items": { "type": "number" } }
+      }
+    },
+    "he2plus": {
+      "type": "object",
+      "properties": {
+        "source": { "type": "string" },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "quantity": { "type": "string" },
+              "reference": { "type": "string" },
+              "this_work": { "type": "number" },
+              "unit": { "type": "string" },
+              "deviation": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "nn_checks": {
+      "type": "object",
+      "properties": {
+        "job": { "type": "string" },
+        "tol_invariance": { "type": "number" },
+        "tol_force": { "type": "number" },
+        "note": { "type": "string" },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "value": { "type": "number" },
+              "status": { "type": "string", "enum": ["PASS", "FAIL", "CONFIRMED", "INFO"] },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "validation_jobs": {
+      "type": "object",
+      "properties": {
+        "main_regression": { "$ref": "#/$defs/test_suite" },
+        "companion_package": { "$ref": "#/$defs/test_suite" },
+        "independent_nn_validation": { "$ref": "#/$defs/nn_metrics" }
+      }
+    }
+  }
+}
